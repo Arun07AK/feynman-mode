@@ -64,4 +64,4 @@ Build prompts with one small function that reads the curriculum data, so the tem
 python3 scripts/check_prompts.py <folder of .txt prompts>
 ```
 
-It checks the three headings, the block's size, the concept and done counts, that the template is present word for word, and the launch URL length.
+It checks the three headings, the block's size, the concept and done counts, that the template is present word for word, and the launch URL length. If the learner uses their own template, add `--template <file>`, or every prompt fails the word-for-word check.
